@@ -21,6 +21,6 @@ http://badge_link
 ## Installation
 
 ```bash
-git clone [https://github.com/username/projectname.git](https://github.com/username/projectname.git)
+git clone https://github.com/username/projectname.git
 cd projectname
 pip install requirements.txt
